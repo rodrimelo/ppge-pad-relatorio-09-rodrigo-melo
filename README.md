@@ -12,7 +12,7 @@
 | Campo | Informação |
 |---|---|
 | **Aluno** | Rodrigo Massao Yoshihara de Albuquerque Melo |
-| **Matrícula** | `2026XXXXXX` |
+| **Matrícula** | `20261002321` |
 | **Disciplina** | Programação e Análise de Dados com Python |
 | **Módulo** | Módulo 11.0 — Funções (`def`, `return`, escopo, docstrings, *type hints*, `*args`/`**kwargs` e `lambda`) |
 | **Professor** | Prof. Dr. Hilton Ramalho (`hilton.martins@academico.ufpb.br`) |
